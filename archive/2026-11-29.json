@@ -1,0 +1,1139 @@
+{
+  "title": "Steam Blasts from Underwater Volcanoes",
+  "description": "A quiet sea floor hides a bubbling volcanic vent.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "elevator",
+    "hospital",
+    "locked",
+    "street",
+    "underwater",
+    "human"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "vent1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"A quiet sea floor hides a bubbling volcanic vent.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "shard1",
+      "name": "rock",
+      "purpose": "appears in the line: \"The shockwave shatters nearby basalt, sending shards flying.\"",
+      "material": "concrete",
+      "color": "#8d8d88",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "hull_piece",
+      "name": "wooden chair",
+      "purpose": "appears in the line: \"Shards pierce the hull, releasing air.\"",
+      "material": "wood_oak",
+      "color": "#9b6b3a",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "steam1",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Air rushes upward, forming a towering steam column instantly.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "water_wave1",
+      "name": "water wave",
+      "purpose": "appears in the line: \"Inside that column, water flashes to vapor at 500 °C, expanding instantly.\"",
+      "material": "skin_dummy",
+      "color": "#dcae8f",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "vent_cone",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"The rapid expansion creates a pressure pulse that cracks the vent’s cone.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "bubble_cluster",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Each pulse sends a ripple of boiling water across the trench.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_elevator_interior",
+      "name": "elevator interior set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            3.8,
+            3.4,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.7,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#a9afb5"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            1.5,
+            1.3,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2b2f33"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_hospital_room",
+      "name": "hospital room set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.5,
+            1.1
+          ],
+          "pos": [
+            0,
+            0.7,
+            -0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#e8eef0"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "pos": [
+            1.5,
+            0.4,
+            -0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#cfd6d9"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            1.3
+          ],
+          "pos": [
+            1.6,
+            0.65,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#555b60"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.35,
+            0.1
+          ],
+          "pos": [
+            1.6,
+            1.45,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#1d2a33"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_locked_doorway",
+      "name": "locked doorway set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.4,
+            2.6,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.3,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8b5a2b"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            -0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.03,
+            0.7
+          ],
+          "pos": [
+            0,
+            0.015,
+            -0.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#3a3a3a"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_street_crosswalk",
+      "name": "street crosswalk set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -1.2
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -0.45
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.05
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.8
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.15,
+            3.4
+          ],
+          "pos": [
+            -2.4,
+            0.075,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#9a9a96"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            4
+          ],
+          "pos": [
+            -1.9,
+            2,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2e3236"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "A quiet sea floor hides a bubbling volcanic vent.",
+      "action": "studio_void: metal_cylinder@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vent1",
+      "lookB": "vent1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "vent1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "vent1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "You’d think the water just steams away.",
+      "action": "elevator_interior: metal_cylinder@wall_back",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vent1",
+      "lookB": "vent1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "suspense",
+      "shotTarget": "vent1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "vent1": {
+          "x": 0,
+          "y": 1.2,
+          "z": -1.6
+        },
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "vent1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_CORNER_HIGH"
+    },
+    {
+      "text": "But the vent erupts, blasting superheated steam like a gun.",
+      "action": "hospital_room: metal_cylinder@bed_surface (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vent1",
+      "lookB": "vent1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "vent1",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "vent1": {
+          "x": 0,
+          "y": 0.95,
+          "z": -0.3
+        },
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "vent1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "vent1"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_WIDE_ROOM"
+    },
+    {
+      "text": "The shockwave shatters nearby basalt, sending shards flying.",
+      "action": "locked_doorway: rock@latch_gap (drop_gravity)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "shard1",
+      "lookB": "shard1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "shard1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "shard1",
+        "at": {
+          "x": 0.5,
+          "y": 0.15,
+          "z": -1.5
+        },
+        "style": "drop",
+        "from": {
+          "x": 0.5,
+          "y": 1.1,
+          "z": -1.5
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "heavy object crash and thud",
+        "seconds": 1
+      },
+      "layout": {
+        "shard1": {
+          "x": 0.5,
+          "y": 1.1,
+          "z": -1.5
+        },
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "shard1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "shard1",
+            "style": "drop",
+            "to": null,
+            "at": {
+              "x": 0.5,
+              "y": 0.15,
+              "z": -1.5
+            },
+            "part": "chest",
+            "from": {
+              "x": 0.5,
+              "y": 1.1,
+              "z": -1.5
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_MACRO_LATCH"
+    },
+    {
+      "text": "Shards pierce the hull, releasing air.",
+      "action": "street_crosswalk: wooden_chair@crosswalk_center",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "hull_piece",
+      "lookB": "hull_piece",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "hull_piece": {
+          "x": 0,
+          "y": 0,
+          "z": 0.2
+        },
+        "set_street_crosswalk": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "hull_piece"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#9fb4c8",
+      "floor": "#3b3d40",
+      "place": "street_crosswalk",
+      "camera": "CAM_STREET_WIDE"
+    },
+    {
+      "text": "Air rushes upward, forming a towering steam column instantly.",
+      "action": "underwater_deep: sphere_particle@mid_water (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "steam1",
+      "lookB": "steam1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "steam1",
+        "at": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0
+        },
+        "style": "flow",
+        "from": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "steam1": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "steam1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "steam1",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 1.5,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_UNDERWATER_WIDE"
+    },
+    {
+      "text": "Inside that column, water flashes to vapor at 500 °C, expanding instantly.",
+      "action": "human_anatomy_cutaway: water_wave@stomach (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "water_wave1",
+      "lookB": "water_wave1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "water_wave1",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "water_wave1": {
+          "x": 0,
+          "y": 1.35,
+          "z": 0.12
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "water_wave1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "water_wave1"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "The rapid expansion creates a pressure pulse that cracks the vent’s cone.",
+      "action": "locked_doorway: metal_cylinder@door_handle (drop_gravity)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vent_cone",
+      "lookB": "vent_cone",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": {
+        "prop": "vent_cone",
+        "at": {
+          "x": 0.55,
+          "y": 0.15,
+          "z": -1.4
+        },
+        "style": "drop",
+        "from": {
+          "x": 0.55,
+          "y": 1.15,
+          "z": -1.4
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "heavy object crash and thud",
+        "seconds": 1
+      },
+      "layout": {
+        "vent_cone": {
+          "x": 0.55,
+          "y": 1.15,
+          "z": -1.4
+        },
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "vent_cone"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "vent_cone",
+            "style": "drop",
+            "to": null,
+            "at": {
+              "x": 0.55,
+              "y": 0.15,
+              "z": -1.4
+            },
+            "part": "chest",
+            "from": {
+              "x": 0.55,
+              "y": 1.15,
+              "z": -1.4
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_EYE_LEVEL_DOOR"
+    },
+    {
+      "text": "Each pulse sends a ripple of boiling water across the trench.",
+      "action": "street_crosswalk: sphere_particle@lane_oncoming (wave)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "bubble_cluster",
+      "lookB": "bubble_cluster",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "bubble_cluster",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "perform": {
+        "bubble_cluster": "wave"
+      },
+      "layout": {
+        "bubble_cluster": {
+          "x": 1.2,
+          "y": 0,
+          "z": -3
+        },
+        "set_street_crosswalk": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bubble_cluster"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "perform",
+            "id": "bubble_cluster",
+            "style": "wave"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#9fb4c8",
+      "floor": "#3b3d40",
+      "place": "street_crosswalk",
+      "camera": "CAM_DRIVER_POV"
+    },
+    {
+      "text": "Eventually the vent collapses, sealing the trench forever.",
+      "action": "elevator_interior: metal_cylinder@panel_right",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vent1",
+      "lookB": "vent1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "vent1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "vent1": {
+          "x": 1.5,
+          "y": 1.3,
+          "z": -1.45
+        },
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "vent1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_CLOSEUP_PANEL"
+    }
+  ]
+}
