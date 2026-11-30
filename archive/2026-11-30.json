@@ -1,0 +1,1057 @@
+{
+  "title": "Silent Bubbles: The Hidden Diver Danger",
+  "description": "A sleek nitrox tank sits beside a curious diver.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "elevator",
+    "human",
+    "hospital",
+    "locked",
+    "street"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "tank1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"A sleek nitrox tank sits beside a curious diver.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "bubble1",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"But the extra O₂ can spark tiny nitrogen bubbles inside.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "chamber1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Doctors scramble, hyperbaric chamber pressure forces bubbles to dissolve.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "sign1",
+      "name": "wooden chair",
+      "purpose": "appears in the line: \"Arterial gas embolism kills more divers than equipment failures.\"",
+      "material": "wood_oak",
+      "color": "#9b6b3a",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_elevator_interior",
+      "name": "elevator interior set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            3.8,
+            3.4,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.7,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#a9afb5"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            1.5,
+            1.3,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2b2f33"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_hospital_room",
+      "name": "hospital room set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.5,
+            1.1
+          ],
+          "pos": [
+            0,
+            0.7,
+            -0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#e8eef0"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "pos": [
+            1.5,
+            0.4,
+            -0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#cfd6d9"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            1.3
+          ],
+          "pos": [
+            1.6,
+            0.65,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#555b60"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.35,
+            0.1
+          ],
+          "pos": [
+            1.6,
+            1.45,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#1d2a33"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_locked_doorway",
+      "name": "locked doorway set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.4,
+            2.6,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.3,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8b5a2b"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            -0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.03,
+            0.7
+          ],
+          "pos": [
+            0,
+            0.015,
+            -0.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#3a3a3a"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_street_crosswalk",
+      "name": "street crosswalk set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -1.2
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -0.45
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.05
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.8
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.15,
+            3.4
+          ],
+          "pos": [
+            -2.4,
+            0.075,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#9a9a96"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            4
+          ],
+          "pos": [
+            -1.9,
+            2,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2e3236"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "A sleek nitrox tank sits beside a curious diver.",
+      "action": "studio_void: metal_cylinder@right_stand, human_dummy@left_stand",
+      "poseA": "curious",
+      "poseB": "calm",
+      "lookA": "tank1",
+      "lookB": "tank1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "tank1": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "tank1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "You think the extra oxygen just extends bottom time.",
+      "action": "elevator_interior: human_dummy@panel_right",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "suspense",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 1.5,
+          "y": 1.3,
+          "z": -1.45
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_CORNER_HIGH"
+    },
+    {
+      "text": "But the extra O₂ can spark tiny nitrogen bubbles inside.",
+      "action": "human_anatomy_cutaway: sphere_particle@bloodstream (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "bubble1",
+      "lookB": "bubble1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "arm",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "bubble1",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "bubble1": {
+          "x": -0.32,
+          "y": 1.35,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bubble1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "bubble1"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "Those bubbles hitch a ride through veins, heading straight upward.",
+      "action": "human_anatomy_cutaway: sphere_particle@lungs (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "bubble1",
+      "lookB": "bubble1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "bubble1",
+        "at": {
+          "x": 0,
+          "y": 0.95,
+          "z": 0.1
+        },
+        "style": "flow",
+        "from": {
+          "x": 0,
+          "y": 1.85,
+          "z": 0.1
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "bubble1": {
+          "x": 0,
+          "y": 1.85,
+          "z": 0.1
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bubble1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "bubble1",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 0.95,
+              "z": 0.1
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 1.85,
+              "z": 0.1
+            }
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "When they breach the lung filter, they surge into arteries.",
+      "action": "human_anatomy_cutaway: sphere_particle@throat_pipe (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "bubble1",
+      "lookB": "bubble1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "head",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "bubble1",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "bubble1": {
+          "x": 0,
+          "y": 2.02,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bubble1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "bubble1"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "A sudden bubble bursts in the brain’s tiny capillaries.",
+      "action": "human_anatomy_cutaway: sphere_particle@brain (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "bubble1",
+      "lookB": "bubble1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "head",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "bubble1",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "bubble1": {
+          "x": 0,
+          "y": 2.32,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bubble1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "bubble1"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_FLOW_TRACK"
+    },
+    {
+      "text": "The result? Instant blackout.",
+      "action": "hospital_room: human_dummy@bed_surface",
+      "poseA": "calm",
+      "poseB": "collapse",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "B",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": true,
+          "x": 0.32,
+          "y": 0.95,
+          "z": -0.3
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "B"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_WIDE_ROOM"
+    },
+    {
+      "text": "Doctors scramble, hyperbaric chamber pressure forces bubbles to dissolve.",
+      "action": "hospital_room: metal_cylinder@side_table, human_dummy@bed_head",
+      "poseA": "calm",
+      "poseB": "collapse",
+      "lookA": "chamber1",
+      "lookB": "chamber1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "B",
+      "shot": "crash_zoom",
+      "shotTarget": "B",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "chamber1": {
+          "x": 1.5,
+          "y": 0.8,
+          "z": -0.5
+        },
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": true,
+          "x": -0.58,
+          "y": 0.95,
+          "z": -0.3
+        }
+      },
+      "expect": {
+        "objects": [
+          "chamber1"
+        ],
+        "chars": [
+          "B"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_CLOSEUP_PATIENT"
+    },
+    {
+      "text": "If treatment delays, permanent neural damage can follow.",
+      "action": "locked_doorway: human_dummy@door_handle",
+      "poseA": "calm",
+      "poseB": "pain",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "B",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": true,
+          "x": 0.55,
+          "y": 1.15,
+          "z": -1.4
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "B"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_EYE_LEVEL_DOOR"
+    },
+    {
+      "text": "Arterial gas embolism kills more divers than equipment failures.",
+      "action": "street_crosswalk: wooden_chair@crosswalk_center",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "sign1",
+      "lookB": "sign1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "sign1": {
+          "x": 0,
+          "y": 0,
+          "z": 0.2
+        },
+        "set_street_crosswalk": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "sign1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#9fb4c8",
+      "floor": "#3b3d40",
+      "place": "street_crosswalk",
+      "camera": "CAM_STREET_WIDE"
+    }
+  ]
+}
