@@ -1,0 +1,1193 @@
+{
+  "title": "Battery Vent Burst: A Hidden Fire Hazard",
+  "description": "A sleek lithium battery sits on a sterile table.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "elevator",
+    "street",
+    "locked",
+    "hospital",
+    "human"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "bat1",
+      "name": "battery pack",
+      "purpose": "appears in the line: \"A sleek lithium battery sits on a sterile table.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "vent1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Inside, a tiny vent tube hides a pressure trap.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "gas1",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"The vent erupts, hot gas rushes out like a jet.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "flame1",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Flames ignite the plastic panel, sparks tumble down.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "panel1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Flames ignite the plastic panel, sparks tumble down.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "smoke1",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Smoke seeps into a nearby locked doorway, alarms blare.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "door1",
+      "name": "wooden chair",
+      "purpose": "appears in the line: \"Smoke seeps into a nearby locked doorway, alarms blare.\"",
+      "material": "wood_oak",
+      "color": "#9b6b3a",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "equip1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Fire spreads to the hospital's equipment, metal warps.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "beam1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Ragged steel beams buckle as heat weakens their core.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_elevator_interior",
+      "name": "elevator interior set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            3.8,
+            3.4,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.7,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#a9afb5"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            1.5,
+            1.3,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2b2f33"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_street_crosswalk",
+      "name": "street crosswalk set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -1.2
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -0.45
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.05
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.8
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.15,
+            3.4
+          ],
+          "pos": [
+            -2.4,
+            0.075,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#9a9a96"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            4
+          ],
+          "pos": [
+            -1.9,
+            2,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2e3236"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_locked_doorway",
+      "name": "locked doorway set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.4,
+            2.6,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.3,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8b5a2b"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            -0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.03,
+            0.7
+          ],
+          "pos": [
+            0,
+            0.015,
+            -0.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#3a3a3a"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_hospital_room",
+      "name": "hospital room set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.5,
+            1.1
+          ],
+          "pos": [
+            0,
+            0.7,
+            -0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#e8eef0"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "pos": [
+            1.5,
+            0.4,
+            -0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#cfd6d9"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            1.3
+          ],
+          "pos": [
+            1.6,
+            0.65,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#555b60"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.35,
+            0.1
+          ],
+          "pos": [
+            1.6,
+            1.45,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#1d2a33"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "A sleek lithium battery sits on a sterile table.",
+      "action": "studio_void: battery_pack@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "bat1",
+      "lookB": "bat1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "bat1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bat1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "People assume it’s safe until it’s plugged in.",
+      "action": "studio_void: human_dummy@left_stand, battery_pack@center_floor",
+      "poseA": "curious",
+      "poseB": "calm",
+      "lookA": "bat1",
+      "lookB": "bat1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "bat1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bat1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "Inside, a tiny vent tube hides a pressure trap.",
+      "action": "studio_void: metal_cylinder@right_stand (pulse_glow), battery_pack@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vent1",
+      "lookB": "vent1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "vent1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "vent1",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "vent1": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        },
+        "bat1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "vent1",
+          "bat1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "vent1"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    },
+    {
+      "text": "Heat builds, gas pressure climbs faster than expected.",
+      "action": "elevator_interior: battery_pack@floor_center, metal_cylinder@panel_right (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vent1",
+      "lookB": "vent1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "suspense",
+      "shotTarget": "vent1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "vent1",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "bat1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "vent1": {
+          "x": 1.5,
+          "y": 1.3,
+          "z": -1.45
+        },
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bat1",
+          "vent1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "vent1"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_CORNER_HIGH"
+    },
+    {
+      "text": "The vent erupts, hot gas rushes out like a jet.",
+      "action": "elevator_interior: sphere_particle@ceiling_cable (flow_path), metal_cylinder@panel_right",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "gas1",
+      "lookB": "gas1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "worm_eye",
+      "shotTarget": "gas1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "gas1",
+        "at": {
+          "x": 0,
+          "y": 3.6,
+          "z": -0.6
+        },
+        "style": "flow",
+        "from": {
+          "x": 0,
+          "y": 4.5,
+          "z": -0.6
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "gas1": {
+          "x": 0,
+          "y": 4.5,
+          "z": -0.6
+        },
+        "vent1": {
+          "x": 1.5,
+          "y": 1.3,
+          "z": -1.45
+        },
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "gas1",
+          "vent1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "gas1",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 3.6,
+              "z": -0.6
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 4.5,
+              "z": -0.6
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_LOW_FLOOR"
+    },
+    {
+      "text": "Flames ignite the plastic panel, sparks tumble down.",
+      "action": "street_crosswalk: sphere_particle@lane_oncoming (drop_gravity), metal_cylinder@pole_top",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "flame1",
+      "lookB": "flame1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "flame1",
+        "at": {
+          "x": 1.2,
+          "y": 0.15,
+          "z": -3
+        },
+        "style": "drop",
+        "from": {
+          "x": 1.2,
+          "y": 0,
+          "z": -3
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "heavy object crash and thud",
+        "seconds": 1
+      },
+      "layout": {
+        "flame1": {
+          "x": 1.2,
+          "y": 0,
+          "z": -3
+        },
+        "panel1": {
+          "x": -1.9,
+          "y": 3.8,
+          "z": -1.5
+        },
+        "set_street_crosswalk": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "flame1",
+          "panel1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "flame1",
+            "style": "drop",
+            "to": null,
+            "at": {
+              "x": 1.2,
+              "y": 0.15,
+              "z": -3
+            },
+            "part": "chest",
+            "from": {
+              "x": 1.2,
+              "y": 0,
+              "z": -3
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#9fb4c8",
+      "floor": "#3b3d40",
+      "place": "street_crosswalk",
+      "camera": "CAM_STREET_WIDE"
+    },
+    {
+      "text": "Smoke seeps into a nearby locked doorway, alarms blare.",
+      "action": "locked_doorway: sphere_particle@latch_gap, wooden_chair@door_handle",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "smoke1",
+      "lookB": "smoke1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "smoke1": {
+          "x": 0.5,
+          "y": 1.1,
+          "z": -1.5
+        },
+        "door1": {
+          "x": 0.55,
+          "y": 1.15,
+          "z": -1.4
+        },
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "smoke1",
+          "door1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_EYE_LEVEL_DOOR"
+    },
+    {
+      "text": "Fire spreads to the hospital's equipment, metal warps.",
+      "action": "hospital_room: human_dummy@bed_head, metal_cylinder@monitor_stand",
+      "poseA": "calm",
+      "poseB": "shock",
+      "lookA": "equip1",
+      "lookB": "equip1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "B",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "equip1": {
+          "x": 1.6,
+          "y": 1.45,
+          "z": -1.5
+        },
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": true,
+          "x": -0.9,
+          "y": 0.95,
+          "z": -0.3
+        }
+      },
+      "expect": {
+        "objects": [
+          "equip1"
+        ],
+        "chars": [
+          "B"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_WIDE_ROOM"
+    },
+    {
+      "text": "Ragged steel beams buckle as heat weakens their core.",
+      "action": "hospital_room: metal_cylinder@side_table (ragdoll_hit), human_dummy@bed_surface",
+      "poseA": "calm",
+      "poseB": "collapse",
+      "lookA": "beam1",
+      "lookB": "beam1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "B",
+      "shot": "crash_zoom",
+      "shotTarget": "B",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": {
+        "prop": "beam1",
+        "to": "B",
+        "part": "chest",
+        "style": "fly",
+        "from": {
+          "x": 1.5,
+          "y": 0.8,
+          "z": -0.5
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "dull body impact thud",
+        "seconds": 1
+      },
+      "layout": {
+        "beam1": {
+          "x": 1.5,
+          "y": 0.8,
+          "z": -0.5
+        },
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": true,
+          "x": 0.32,
+          "y": 0.95,
+          "z": -0.3
+        }
+      },
+      "expect": {
+        "objects": [
+          "beam1"
+        ],
+        "chars": [
+          "B"
+        ],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "beam1",
+            "style": "fly",
+            "to": "B",
+            "at": null,
+            "part": "chest",
+            "from": {
+              "x": 1.5,
+              "y": 0.8,
+              "z": -0.5
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_CLOSEUP_PATIENT"
+    },
+    {
+      "text": "That vent design caused 7% of all ground‑fire incidents.",
+      "action": "human_anatomy_cutaway: battery_pack@stomach, metal_cylinder@throat_pipe",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "bat1",
+      "lookB": "bat1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "bat1": {
+          "x": 0,
+          "y": 1.35,
+          "z": 0.12
+        },
+        "vent1": {
+          "x": 0,
+          "y": 2.02,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "bat1",
+          "vent1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    }
+  ]
+}
