@@ -1,0 +1,664 @@
+{
+  "title": "Axolotl's Heart Regeneration Miracle",
+  "description": "A tiny salamander sits, eyes blinking in a glass tank.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "human"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "axolotl_01",
+      "name": "axolotl dummy",
+      "purpose": "appears in the line: \"A tiny salamander sits, eyes blinking in a glass tank.\"",
+      "material": "skin_dummy",
+      "color": "#dcae8f",
+      "creature": true,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "stem_cells_01",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Stem cells flood the gap, forming a glowing ribbon.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "new_tissue_01",
+      "name": "muscle fiber",
+      "purpose": "appears in the line: \"Within days, the ribbon thickens into beating muscle.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "nerve_01",
+      "name": "wire like",
+      "purpose": "appears in the line: \"Nerves sprout, linking the new tissue to the nervous hub.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    }
+  ],
+  "beats": [
+    {
+      "text": "A tiny salamander sits, eyes blinking in a glass tank.",
+      "action": "studio_void: axolotl_dummy@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "axolotl_01",
+      "lookB": "axolotl_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "axolotl_01": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "axolotl_01"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "You’d think a simple pet, just cute and harmless.",
+      "action": "studio_void: axolotl_dummy@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "axolotl_01",
+      "lookB": "axolotl_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "axolotl_01",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "axolotl_01": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "axolotl_01"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "But lose its heart, and it can grow a brand‑new one.",
+      "action": "studio_void: axolotl_dummy@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "axolotl_01",
+      "lookB": "axolotl_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "axolotl_01",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "axolotl_01": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "axolotl_01"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    },
+    {
+      "text": "Inside, the missing chamber leaves a gaping void.",
+      "action": "human_anatomy_cutaway: axolotl_dummy@heart",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "axolotl_01",
+      "lookB": "axolotl_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "axolotl_01": {
+          "x": 0.07,
+          "y": 1.75,
+          "z": 0.15
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "axolotl_01"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "Stem cells flood the gap, forming a glowing ribbon.",
+      "action": "human_anatomy_cutaway: sphere_particle@heart (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "stem_cells_01",
+      "lookB": "stem_cells_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "stem_cells_01",
+        "at": {
+          "x": 0.07,
+          "y": 0.85,
+          "z": 0.15
+        },
+        "style": "flow",
+        "from": {
+          "x": 0.07,
+          "y": 1.75,
+          "z": 0.15
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "stem_cells_01": {
+          "x": 0.07,
+          "y": 1.75,
+          "z": 0.15
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "stem_cells_01"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "stem_cells_01",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": 0.07,
+              "y": 0.85,
+              "z": 0.15
+            },
+            "part": "chest",
+            "from": {
+              "x": 0.07,
+              "y": 1.75,
+              "z": 0.15
+            }
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "Within days, the ribbon thickens into beating muscle.",
+      "action": "human_anatomy_cutaway: muscle_fiber@heart (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "new_tissue_01",
+      "lookB": "new_tissue_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "new_tissue_01",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "new_tissue_01": {
+          "x": 0.07,
+          "y": 1.75,
+          "z": 0.15
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "new_tissue_01"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "new_tissue_01"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_FLOW_TRACK"
+    },
+    {
+      "text": "Nerves sprout, linking the new tissue to the nervous hub.",
+      "action": "human_anatomy_cutaway: wire_like@brain",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "nerve_01",
+      "lookB": "nerve_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "head",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "nerve_01": {
+          "x": 0,
+          "y": 2.32,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "nerve_01"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "The fresh chamber pumps blood, syncing with the original rhythm.",
+      "action": "human_anatomy_cutaway: axolotl_dummy@heart (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "axolotl_01",
+      "lookB": "axolotl_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "axolotl_01",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "axolotl_01": {
+          "x": 0.07,
+          "y": 1.75,
+          "z": 0.15
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "axolotl_01"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "axolotl_01"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "Now the salamander darts, its heart whole again, no scar.",
+      "action": "studio_void: axolotl_dummy@right_stand (walk)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "axolotl_01",
+      "lookB": "axolotl_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "perform": {
+        "axolotl_01": "walk"
+      },
+      "layout": {
+        "axolotl_01": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "axolotl_01"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "perform",
+            "id": "axolotl_01",
+            "style": "walk"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "Axolotls can fully regenerate a lost heart, a feat unmatched elsewhere.",
+      "action": "studio_void: axolotl_dummy@left_stand",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "axolotl_01",
+      "lookB": "axolotl_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "axolotl_01",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "axolotl_01": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "axolotl_01"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    }
+  ]
+}
