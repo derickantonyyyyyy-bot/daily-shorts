@@ -1,0 +1,1009 @@
+{
+  "title": "The Silent Killer Beneath Arctic Ice",
+  "description": "Beneath the Arctic ice, cold water swirls silently.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "underwater",
+    "studio",
+    "human",
+    "locked",
+    "street",
+    "hospital"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "underwater_deep",
+    "wall": "#0c2a44",
+    "floor": "#c2b280"
+  },
+  "props": [
+    {
+      "id": "ice1",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"Beneath the Arctic ice, cold water swirls silently.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "wave1",
+      "name": "water wave",
+      "purpose": "appears in the line: \"You’d think the water just drifts.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "brin1",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"But brine spikes down, birthing a deadly ice tube.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "sensor1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"In the lab, sensors watch the tube’s growth.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "door1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"The door’s latch freezes, refusing to open any further.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "car1",
+      "name": "car sedan",
+      "purpose": "appears in the line: \"A driver sees the frozen lane, brakes scream.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_locked_doorway",
+      "name": "locked doorway set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.4,
+            2.6,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.3,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8b5a2b"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            -0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.03,
+            0.7
+          ],
+          "pos": [
+            0,
+            0.015,
+            -0.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#3a3a3a"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_street_crosswalk",
+      "name": "street crosswalk set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -1.2
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -0.45
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.05
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.8
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.15,
+            3.4
+          ],
+          "pos": [
+            -2.4,
+            0.075,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#9a9a96"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            4
+          ],
+          "pos": [
+            -1.9,
+            2,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2e3236"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_hospital_room",
+      "name": "hospital room set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.5,
+            1.1
+          ],
+          "pos": [
+            0,
+            0.7,
+            -0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#e8eef0"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "pos": [
+            1.5,
+            0.4,
+            -0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#cfd6d9"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            1.3
+          ],
+          "pos": [
+            1.6,
+            0.65,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#555b60"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.35,
+            0.1
+          ],
+          "pos": [
+            1.6,
+            1.45,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#1d2a33"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "Beneath the Arctic ice, cold water swirls silently.",
+      "action": "underwater_deep: ice_spike@mid_water",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "ice1",
+      "lookB": "ice1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "ice1": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "ice1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_UNDERWATER_WIDE"
+    },
+    {
+      "text": "You’d think the water just drifts.",
+      "action": "underwater_deep: water_wave@mid_water (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "wave1",
+      "lookB": "wave1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "wave1",
+        "at": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0
+        },
+        "style": "flow",
+        "from": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "wave1": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "wave1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "wave1",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 1.5,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_CLOSEUP_FACE"
+    },
+    {
+      "text": "But brine spikes down, birthing a deadly ice tube.",
+      "action": "underwater_deep: ice_spike@ocean_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "brin1",
+      "lookB": "brin1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "top_down",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "brin1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "brin1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_ABOVE_LOOKING_DOWN"
+    },
+    {
+      "text": "In the lab, sensors watch the tube’s growth.",
+      "action": "studio_void: metal_cylinder@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "sensor1",
+      "lookB": "sensor1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "sensor1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "sensor1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "A diver watches, then the icy column crashes onto him.",
+      "action": "studio_void: human_dummy@left_stand, ice_spike@right_stand (drop_gravity)",
+      "poseA": "curious",
+      "poseB": "calm",
+      "lookA": "brin1",
+      "lookB": "brin1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "brin1",
+        "to": "A",
+        "part": "chest",
+        "style": "drop",
+        "from": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "heavy object crash and thud",
+        "seconds": 1
+      },
+      "layout": {
+        "brin1": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "brin1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "brin1",
+            "style": "drop",
+            "to": "A",
+            "at": null,
+            "part": "chest",
+            "from": {
+              "x": 1.1,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "Inside his body, blood rushes toward the freezing intruder.",
+      "action": "human_anatomy_cutaway: human_dummy@bloodstream",
+      "poseA": "collapse",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {},
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0.32,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "The brinicle pulses, instantly turning blood into solid ice.",
+      "action": "human_anatomy_cutaway: ice_spike@bloodstream (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "brin1",
+      "lookB": "brin1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "arm",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "brin1",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "brin1": {
+          "x": -0.32,
+          "y": 1.35,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "brin1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "brin1"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "The door’s latch freezes, refusing to open any further.",
+      "action": "locked_doorway: metal_cylinder@door_handle",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "door1",
+      "lookB": "door1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "door1": {
+          "x": 0.55,
+          "y": 1.15,
+          "z": -1.4
+        },
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "door1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_EYE_LEVEL_DOOR"
+    },
+    {
+      "text": "A driver sees the frozen lane, brakes scream.",
+      "action": "street_crosswalk: car_sedan@lane_oncoming",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "car1",
+      "lookB": "car1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "car1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "car1": {
+          "x": 1.2,
+          "y": 0,
+          "z": -3
+        },
+        "set_street_crosswalk": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "car1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#9fb4c8",
+      "floor": "#3b3d40",
+      "place": "street_crosswalk",
+      "camera": "CAM_DRIVER_POV"
+    },
+    {
+      "text": "His heart stops as ice seals his bloodstream permanently.",
+      "action": "hospital_room: human_dummy@bed_surface (ragdoll_hit)",
+      "poseA": "collapse",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "crash_zoom",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": {
+        "text": "dull body impact thud",
+        "seconds": 1
+      },
+      "shake": 0.06,
+      "layout": {
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0.32,
+          "y": 0.95,
+          "z": -0.3
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "ragdoll",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_CLOSEUP_PATIENT"
+    }
+  ]
+}
