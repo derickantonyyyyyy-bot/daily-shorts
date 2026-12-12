@@ -1,0 +1,993 @@
+{
+  "title": "When Oil Becomes a Kitchen Bomb",
+  "description": "A sizzling pan sits idle, oil glistening like liquid gold.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "human",
+    "elevator",
+    "locked",
+    "street",
+    "hospital"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "pan",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"A sizzling pan sits idle, oil glistening like liquid gold.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "monitor",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Doctors say inhaling those hot fumes can scorch lungs, causing permanent damage.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_elevator_interior",
+      "name": "elevator interior set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            3.8,
+            3.4,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.7,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#a9afb5"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            1.5,
+            1.3,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2b2f33"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_locked_doorway",
+      "name": "locked doorway set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.4,
+            2.6,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.3,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8b5a2b"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            -0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.03,
+            0.7
+          ],
+          "pos": [
+            0,
+            0.015,
+            -0.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#3a3a3a"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_street_crosswalk",
+      "name": "street crosswalk set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -1.2
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            -0.45
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.05
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.005,
+            1.8
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#f2f2f2"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.15,
+            3.4
+          ],
+          "pos": [
+            -2.4,
+            0.075,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#9a9a96"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            4
+          ],
+          "pos": [
+            -1.9,
+            2,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2e3236"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_hospital_room",
+      "name": "hospital room set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.5,
+            1.1
+          ],
+          "pos": [
+            0,
+            0.7,
+            -0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#e8eef0"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "pos": [
+            1.5,
+            0.4,
+            -0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#cfd6d9"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            1.3
+          ],
+          "pos": [
+            1.6,
+            0.65,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#555b60"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.35,
+            0.1
+          ],
+          "pos": [
+            1.6,
+            1.45,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#1d2a33"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "A sizzling pan sits idle, oil glistening like liquid gold.",
+      "action": "studio_void: metal_cylinder@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pan": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "You think the oil will just melt.",
+      "action": "studio_void: metal_cylinder@center_floor, human_dummy@left_stand",
+      "poseA": "curious",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pan": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "But heat can push oil past its flash point, sparking fire.",
+      "action": "studio_void: metal_cylinder@center_floor, human_dummy@right_stand",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "hazard_ecu",
+      "shotTarget": "pan",
+      "shotTo": "A",
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pan": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    },
+    {
+      "text": "Inside the pan, oil molecules vibrate, breaking down into flammable gases.",
+      "action": "human_anatomy_cutaway: human_dummy@stomach",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "B",
+      "shot": "cutaway",
+      "shotTarget": "B",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {},
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "B"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "B"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "When the pan hits 300°C, those gases ignite instantly, a blue flash erupts.",
+      "action": "studio_void: metal_cylinder@center_floor (pulse_glow), human_dummy@left_stand",
+      "poseA": "shock",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "pan",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "pan": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "pan"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "The sudden flame licks the stainless steel, heating it like a furnace.",
+      "action": "elevator_interior: metal_cylinder@panel_right, human_dummy@floor_center",
+      "poseA": "curious",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "suspense",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pan": {
+          "x": 1.5,
+          "y": 1.3,
+          "z": -1.45
+        },
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_CORNER_HIGH"
+    },
+    {
+      "text": "Heat warps the lid, sealing pressure.",
+      "action": "locked_doorway: metal_cylinder@door_handle",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pan": {
+          "x": 0.55,
+          "y": 1.15,
+          "z": -1.4
+        },
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_EYE_LEVEL_DOOR"
+    },
+    {
+      "text": "Pressure builds, then bursts, oil shoots out, coating the kitchen in fire.",
+      "action": "street_crosswalk: metal_cylinder@crosswalk_center (ragdoll_hit)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "projectile_pov",
+      "shotTarget": "pan",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "pan",
+        "at": {
+          "x": 0,
+          "y": 0.3,
+          "z": 0.3
+        },
+        "style": "fly",
+        "from": {
+          "x": 0,
+          "y": 0,
+          "z": 0.2
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "dull body impact thud",
+        "seconds": 1
+      },
+      "layout": {
+        "pan": {
+          "x": 0,
+          "y": 0,
+          "z": 0.2
+        },
+        "set_street_crosswalk": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "pan",
+            "style": "fly",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 0.3,
+              "z": 0.3
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 0,
+              "z": 0.2
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#9fb4c8",
+      "floor": "#3b3d40",
+      "place": "street_crosswalk",
+      "camera": "CAM_DRIVER_POV"
+    },
+    {
+      "text": "Doctors say inhaling those hot fumes can scorch lungs, causing permanent damage.",
+      "action": "hospital_room: metal_cylinder@monitor_stand",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "monitor",
+      "lookB": "monitor",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "monitor": {
+          "x": 1.6,
+          "y": 1.45,
+          "z": -1.5
+        },
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "monitor"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_WIDE_ROOM"
+    },
+    {
+      "text": "The pan’s flash point is 260°C; exceed it and you’ve created a kitchen bomb.",
+      "action": "studio_void: metal_cylinder@center_floor, human_dummy@right_stand",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pan",
+      "lookB": "pan",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pan": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pan"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    }
+  ]
+}
