@@ -1,0 +1,799 @@
+{
+  "title": "Frozen Heart Frog Survival",
+  "description": "A tiny frog sits on a leaf, eyes glinting.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "human",
+    "elevator",
+    "locked",
+    "underwater",
+    "hospital"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "frog1",
+      "name": "frog dummy",
+      "purpose": "appears in the line: \"A tiny frog sits on a leaf, eyes glinting.\"",
+      "material": "skin_dummy",
+      "color": "#dcae8f",
+      "creature": true,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "protein1",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Glowing proteins swarm, preventing ice crystals from piercing cells.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_elevator_interior",
+      "name": "elevator interior set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            3.8,
+            3.4,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.7,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#a9afb5"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            1.5,
+            1.3,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2b2f33"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_locked_doorway",
+      "name": "locked doorway set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.4,
+            2.6,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.3,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8b5a2b"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            -0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.03,
+            0.7
+          ],
+          "pos": [
+            0,
+            0.015,
+            -0.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#3a3a3a"
+        }
+      ],
+      "noBlocks": true
+    },
+    {
+      "id": "set_hospital_room",
+      "name": "hospital room set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.6,
+            0.5,
+            1.1
+          ],
+          "pos": [
+            0,
+            0.7,
+            -0.3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#e8eef0"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "pos": [
+            1.5,
+            0.4,
+            -0.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#cfd6d9"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            1.3
+          ],
+          "pos": [
+            1.6,
+            0.65,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#555b60"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.35,
+            0.1
+          ],
+          "pos": [
+            1.6,
+            1.45,
+            -1.5
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#1d2a33"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "A tiny frog sits on a leaf, eyes glinting.",
+      "action": "studio_void: frog_dummy@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "frog1",
+      "lookB": "frog1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "frog1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "frog1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "You’d assume it simply croaks, hops away, and disappears into night without warning.",
+      "action": "studio_void: frog_dummy@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "frog1",
+      "lookB": "frog1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "frog1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "frog1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "frog1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "But this frog can freeze its heart for weeks.",
+      "action": "human_anatomy_cutaway: human_dummy@heart",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {},
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "It waddles into icy water, skin turning translucent.",
+      "action": "studio_void: frog_dummy@left_stand (walk)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "frog1",
+      "lookB": "frog1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "perform": {
+        "frog1": "walk"
+      },
+      "layout": {
+        "frog1": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "frog1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "perform",
+            "id": "frog1",
+            "style": "walk"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "Blood thins dramatically, heart cells halt their rhythm like a paused, silent film.",
+      "action": "human_anatomy_cutaway: human_dummy@heart",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {},
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "Glowing proteins swarm, preventing ice crystals from piercing cells.",
+      "action": "studio_void: sphere_particle@center_floor (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "protein1",
+      "lookB": "protein1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "protein1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "protein1",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "protein1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "protein1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "protein1"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    },
+    {
+      "text": "Metabolism drops to 1%, breathing slows to a whisper.",
+      "action": "elevator_interior: frog_dummy@floor_center",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "frog1",
+      "lookB": "frog1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "suspense",
+      "shotTarget": "frog1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "frog1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "frog1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_CORNER_HIGH"
+    },
+    {
+      "text": "The frog can survive frozen for up to eight months.",
+      "action": "locked_doorway: frog_dummy@door_handle",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "frog1",
+      "lookB": "frog1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "frog1": {
+          "x": 0.55,
+          "y": 1.15,
+          "z": -1.4
+        },
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "frog1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_EYE_LEVEL_DOOR"
+    },
+    {
+      "text": "When spring warms, blood rushes, heart thumps back alive.",
+      "action": "underwater_deep: frog_dummy@mid_water",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "frog1",
+      "lookB": "frog1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "frog1": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "frog1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_UNDERWATER_WIDE"
+    },
+    {
+      "text": "Wood frogs are the only vertebrates that truly survive heart freeze.",
+      "action": "hospital_room: human_dummy@bed_surface",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "set_hospital_room": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0.95,
+          "z": -0.3
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#dfe9e8",
+      "floor": "#b9c7c6",
+      "place": "hospital_room",
+      "camera": "CAM_XRAY_BODY"
+    }
+  ]
+}
