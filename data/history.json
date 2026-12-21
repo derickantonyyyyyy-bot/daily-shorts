@@ -143,5 +143,10 @@
     "date": "2026-12-20",
     "title": "Methane Hydrate Burst Under the Sea",
     "setting": "underwater_deep"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Rapid Ascent Lung Burst",
+    "setting": "studio_void"
   }
 ]
