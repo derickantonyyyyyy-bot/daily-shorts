@@ -1,0 +1,723 @@
+{
+  "title": "When Water Meets Superheated Oil",
+  "description": "A hot wok glows, oil ripples like liquid metal.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "human"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "wok1",
+      "name": "metal wok",
+      "purpose": "appears in the line: \"A hot wok glows, oil ripples like liquid metal.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "oil1",
+      "name": "oil pool",
+      "purpose": "appears in the line: \"A hot wok glows, oil ripples like liquid metal.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "water_drop1",
+      "name": "water drop",
+      "purpose": "appears in the line: \"Instead, the droplet detonates, igniting a blinding flash.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "fire1",
+      "name": "fire burst",
+      "purpose": "appears in the line: \"The fire erupts, licking the metal and scattering sparks.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "oil_splash1",
+      "name": "oil splash",
+      "purpose": "appears in the line: \"Superheated oil splatters, coating the counter in searing droplets.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "blood1",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Blood rushes toward the injury, a crimson river of pain.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "gauze1",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Paramedics rush in, cooling the burn with sterile gauze.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    }
+  ],
+  "beats": [
+    {
+      "text": "A hot wok glows, oil ripples like liquid metal.",
+      "action": "studio_void: metal_wok@center_floor, oil_pool@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "wok1",
+      "lookB": "wok1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "wok1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "oil1": {
+          "x": 0.4,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "wok1",
+          "oil1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "You think water will simply steam away.",
+      "action": "studio_void: human_dummy@right_stand",
+      "poseA": "curious",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {},
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "Instead, the droplet detonates, igniting a blinding flash.",
+      "action": "studio_void: water_drop@left_stand (drop_gravity)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "water_drop1",
+      "lookB": "water_drop1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "water_drop1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "water_drop1",
+        "at": {
+          "x": -1.1,
+          "y": 0.15,
+          "z": 0
+        },
+        "style": "drop",
+        "from": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "heavy object crash and thud",
+        "seconds": 1
+      },
+      "layout": {
+        "water_drop1": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "water_drop1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "water_drop1",
+            "style": "drop",
+            "to": null,
+            "at": {
+              "x": -1.1,
+              "y": 0.15,
+              "z": 0
+            },
+            "part": "chest",
+            "from": {
+              "x": -1.1,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    },
+    {
+      "text": "The fire erupts, licking the metal and scattering sparks.",
+      "action": "studio_void: fire_burst@center_floor (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "fire1",
+      "lookB": "fire1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "fire1",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "fire1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "fire1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "fire1"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "Chef jerks back, eyes wide in shock.",
+      "action": "studio_void: human_dummy@right_stand (wave)",
+      "poseA": "shock",
+      "poseB": "calm",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "wide",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {},
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "A"
+        ],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "Superheated oil splatters, coating the counter in searing droplets.",
+      "action": "studio_void: oil_splash@left_stand (drop_gravity)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "oil_splash1",
+      "lookB": "oil_splash1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "oil_splash1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "oil_splash1",
+        "at": {
+          "x": -1.1,
+          "y": 0.15,
+          "z": 0
+        },
+        "style": "drop",
+        "from": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "heavy object crash and thud",
+        "seconds": 1
+      },
+      "layout": {
+        "oil_splash1": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "oil_splash1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "oil_splash1",
+            "style": "drop",
+            "to": null,
+            "at": {
+              "x": -1.1,
+              "y": 0.15,
+              "z": 0
+            },
+            "part": "chest",
+            "from": {
+              "x": -1.1,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    },
+    {
+      "text": "Inside the throat, the water vapor burns the lining instantly.",
+      "action": "human_anatomy_cutaway: human_dummy@throat_pipe (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "collapse",
+      "lookA": "camera",
+      "lookB": "camera",
+      "holdA": null,
+      "holdB": null,
+      "focus": "B",
+      "shot": "xray",
+      "shotTarget": "B",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "who": "B",
+        "part": "chest",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {},
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": true,
+          "x": 0.32,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "expect": {
+        "objects": [],
+        "chars": [
+          "B"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "who": "B"
+          },
+          {
+            "kind": "cutaway",
+            "who": "B"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "Blood rushes toward the injury, a crimson river of pain.",
+      "action": "human_anatomy_cutaway: sphere_particle@bloodstream (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "blood1",
+      "lookB": "blood1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "arm",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": {
+        "prop": "blood1",
+        "at": {
+          "x": -0.32,
+          "y": 0.45,
+          "z": 0.05
+        },
+        "style": "flow",
+        "from": {
+          "x": -0.32,
+          "y": 1.35,
+          "z": 0.05
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "blood1": {
+          "x": -0.32,
+          "y": 1.35,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "blood1"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "blood1",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": -0.32,
+              "y": 0.45,
+              "z": 0.05
+            },
+            "part": "chest",
+            "from": {
+              "x": -0.32,
+              "y": 1.35,
+              "z": 0.05
+            }
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_FLOW_TRACK"
+    },
+    {
+      "text": "Paramedics rush in, cooling the burn with sterile gauze.",
+      "action": "studio_void: metal_cylinder@right_stand",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "gauze1",
+      "lookB": "gauze1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "gauze1": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "gauze1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "Oil ignites at 600°F; a single drop can start a fire.",
+      "action": "studio_void: metal_wok@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "wok1",
+      "lookB": "wok1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "wok1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "wok1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "wok1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    }
+  ]
+}
