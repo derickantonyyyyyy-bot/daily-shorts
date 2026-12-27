@@ -1,0 +1,928 @@
+{
+  "title": "The Silent Ice Killer Beneath the Sea",
+  "description": "A thin black column drifts upward from the ocean floor.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "underwater",
+    "studio",
+    "human",
+    "elevator"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "underwater_deep",
+    "wall": "#0c2a44",
+    "floor": "#c2b280"
+  },
+  "props": [
+    {
+      "id": "brinicle_01",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"A thin black column drifts upward from the ocean floor.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "water_01",
+      "name": "water wave",
+      "purpose": "appears in the line: \"A thin black column drifts upward from the ocean floor.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "ice_cube",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"You'd think cold water just stays frozen, harmlessly.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "brine_flow",
+      "name": "water wave",
+      "purpose": "appears in the line: \"But salty brine sinks, freezing surrounding water into a deadly spear.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "brinicle_02",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"But salty brine sinks, freezing surrounding water into a deadly spear.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "brinicle_03",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"The brinicle reaches up, touching the sea ice ceiling.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "ice_ceiling",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"The brinicle reaches up, touching the sea ice ceiling.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "fish_01",
+      "name": "cat",
+      "purpose": "appears in the line: \"A curious fish swims close, unaware of the cold needle.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": true,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "brinicle_04",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"A curious fish swims close, unaware of the cold needle.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "vessel_01",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Inside the frozen fish, blood vessels burst, releasing brine.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "brinicle_05",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"That brine drips down, extending the brinicle like a growing icicle.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "drip_01",
+      "name": "water wave",
+      "purpose": "appears in the line: \"That brine drips down, extending the brinicle like a growing icicle.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "elevator_ice",
+      "name": "ice spike",
+      "purpose": "appears in the line: \"Soon the brinicle pierces the surface, forming a tunnel of death.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "panel_01",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Soon the brinicle pierces the surface, forming a tunnel of death.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "globe_01",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Brinicles can reach meters, draining ecosystems beneath polar ice.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_elevator_interior",
+      "name": "elevator interior set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            3.8,
+            3.4,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.7,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#a9afb5"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            1.5,
+            1.3,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2b2f33"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "A thin black column drifts upward from the ocean floor.",
+      "action": "underwater_deep: ice_spike@ocean_floor, water_wave@mid_water (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "water_01",
+      "lookB": "water_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "water_01",
+        "at": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0
+        },
+        "style": "flow",
+        "from": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "brinicle_01": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "water_01": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "brinicle_01",
+          "water_01"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "water_01",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 1.5,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_UNDERWATER_WIDE"
+    },
+    {
+      "text": "You'd think cold water just stays frozen, harmlessly.",
+      "action": "studio_void: ice_spike@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "ice_cube",
+      "lookB": "ice_cube",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "ice_cube": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "ice_cube"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "But salty brine sinks, freezing surrounding water into a deadly spear.",
+      "action": "underwater_deep: water_wave@mid_water (flow_path), ice_spike@ocean_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "brine_flow",
+      "lookB": "brine_flow",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "brine_flow",
+        "at": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0
+        },
+        "style": "flow",
+        "from": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "brine_flow": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        },
+        "brinicle_02": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "brine_flow",
+          "brinicle_02"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "brine_flow",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 1.5,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_CLOSEUP_FACE"
+    },
+    {
+      "text": "The brinicle reaches up, touching the sea ice ceiling.",
+      "action": "underwater_deep: ice_spike@ocean_floor, ice_spike@surface_above",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "brinicle_03",
+      "lookB": "brinicle_03",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "top_down",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "brinicle_03": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "ice_ceiling": {
+          "x": 0,
+          "y": 4.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "brinicle_03",
+          "ice_ceiling"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_ABOVE_LOOKING_DOWN"
+    },
+    {
+      "text": "A curious fish swims close, unaware of the cold needle.",
+      "action": "underwater_deep: cat@mid_water (walk), ice_spike@ocean_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "fish_01",
+      "lookB": "fish_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "perform": {
+        "fish_01": "walk"
+      },
+      "layout": {
+        "fish_01": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        },
+        "brinicle_04": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "fish_01",
+          "brinicle_04"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "perform",
+            "id": "fish_01",
+            "style": "walk"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_CLOSEUP_FACE"
+    },
+    {
+      "text": "The fish's scales freeze instantly, turning it into a crystal statue.",
+      "action": "underwater_deep: cat@mid_water (ragdoll_hit)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "fish_01",
+      "lookB": "fish_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": {
+        "prop": "fish_01",
+        "at": {
+          "x": 0,
+          "y": 0.3,
+          "z": 0.3
+        },
+        "style": "fly",
+        "from": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "dull body impact thud",
+        "seconds": 1
+      },
+      "layout": {
+        "fish_01": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "fish_01"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "fish_01",
+            "style": "fly",
+            "to": null,
+            "at": {
+              "x": 0,
+              "y": 0.3,
+              "z": 0.3
+            },
+            "part": "chest",
+            "from": {
+              "x": 0,
+              "y": 1.5,
+              "z": 0
+            }
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_UNDERWATER_WIDE"
+    },
+    {
+      "text": "Inside the frozen fish, blood vessels burst, releasing brine.",
+      "action": "human_anatomy_cutaway: sphere_particle@bloodstream (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "vessel_01",
+      "lookB": "vessel_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "arm",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "vessel_01",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "vessel_01": {
+          "x": -0.32,
+          "y": 1.35,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "vessel_01"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "vessel_01"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "That brine drips down, extending the brinicle like a growing icicle.",
+      "action": "underwater_deep: ice_spike@ocean_floor, water_wave@mid_water (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "drip_01",
+      "lookB": "drip_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "brinicle_05": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "drip_01": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "brinicle_05",
+          "drip_01"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": [
+          {
+            "kind": "motion",
+            "id": "drip_01",
+            "action": "flow_path"
+          }
+        ]
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_UNDERWATER_WIDE"
+    },
+    {
+      "text": "Soon the brinicle pierces the surface, forming a tunnel of death.",
+      "action": "elevator_interior: ice_spike@wall_back, metal_cylinder@panel_right",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "elevator_ice",
+      "lookB": "elevator_ice",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "suspense",
+      "shotTarget": "elevator_ice",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "elevator_ice": {
+          "x": 0,
+          "y": 1.2,
+          "z": -1.6
+        },
+        "panel_01": {
+          "x": 1.5,
+          "y": 1.3,
+          "z": -1.45
+        },
+        "set_elevator_interior": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "elevator_ice",
+          "panel_01"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#8d9399",
+      "floor": "#5d6166",
+      "place": "elevator_interior",
+      "camera": "CAM_CORNER_HIGH"
+    },
+    {
+      "text": "Brinicles can reach meters, draining ecosystems beneath polar ice.",
+      "action": "studio_void: sphere_particle@left_stand (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "globe_01",
+      "lookB": "globe_01",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "globe_01",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "globe_01",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "globe_01": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "globe_01"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "globe_01"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    }
+  ]
+}
