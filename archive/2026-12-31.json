@@ -1,0 +1,779 @@
+{
+  "title": "Pipefish's Oxygen‑Pump Pouch",
+  "description": "A sleek pipefish hovers, its belly oddly swollen.",
+  "tags": [
+    "edutainment",
+    "science",
+    "facts",
+    "shorts",
+    "studio",
+    "underwater",
+    "human",
+    "locked"
+  ],
+  "characters": {
+    "A": {
+      "name": "Dummy A",
+      "role": "",
+      "attitude": ""
+    },
+    "B": {
+      "name": "Dummy B",
+      "role": "",
+      "attitude": ""
+    }
+  },
+  "relationship": "",
+  "setting": {
+    "name": "studio_void",
+    "wall": "#d9dde0",
+    "floor": "#c4c9cd"
+  },
+  "props": [
+    {
+      "id": "pipefish1",
+      "name": "pipefish dummy",
+      "purpose": "appears in the line: \"A sleek pipefish hovers, its belly oddly swollen.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": true,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "pouch_oxygen",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Inside a cutaway, oxygen streams like blood through veins.\"",
+      "material": "matte_plastic",
+      "color": "#c8553d",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "pouch_wall",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"The pouch’s walls pulse, forcing gas into each egg sac.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "door_latch",
+      "name": "metal cylinder",
+      "purpose": "appears in the line: \"Like a door latch releasing pressure, oxygen bursts outward.\"",
+      "material": "worn_metal",
+      "color": "#8a9099",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "fry_swarm",
+      "name": "sphere particle",
+      "purpose": "appears in the line: \"Tiny fry emerge, already breathing thanks to that pump.\"",
+      "material": "translucent_blue",
+      "color": "#6fb7e8",
+      "creature": false,
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0.3
+    },
+    {
+      "id": "set_locked_doorway",
+      "name": "locked doorway set",
+      "purpose": "set dressing",
+      "layer": "midground",
+      "x": 0,
+      "holdable": false,
+      "weight": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.4,
+            2.6,
+            0.1
+          ],
+          "pos": [
+            0,
+            1.3,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8b5a2b"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            -0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.15,
+            2.8,
+            0.2
+          ],
+          "pos": [
+            0.8,
+            1.4,
+            -1.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#8d8d88"
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.03,
+            0.7
+          ],
+          "pos": [
+            0,
+            0.015,
+            -0.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "color": "#3a3a3a"
+        }
+      ],
+      "noBlocks": true
+    }
+  ],
+  "beats": [
+    {
+      "text": "A sleek pipefish hovers, its belly oddly swollen.",
+      "action": "studio_void: pipefish_dummy@center_floor",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pipefish1",
+      "lookB": "pipefish1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pipefish1": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pipefish1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "You’d think it just tucks eggs inside.",
+      "action": "studio_void: pipefish_dummy@left_stand (wave)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pipefish1",
+      "lookB": "pipefish1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "pipefish1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "perform": {
+        "pipefish1": "wave"
+      },
+      "layout": {
+        "pipefish1": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pipefish1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "perform",
+            "id": "pipefish1",
+            "style": "wave"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_MEDIUM_ACTOR"
+    },
+    {
+      "text": "But its pouch actually pumps oxygen like a tiny lung.",
+      "action": "studio_void: pipefish_dummy@right_stand (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pipefish1",
+      "lookB": "pipefish1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "pipefish1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "pipefish1",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "pipefish1": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pipefish1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "pipefish1"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    },
+    {
+      "text": "Underwater, the male swims, pouch expanding rhythmically.",
+      "action": "underwater_deep: pipefish_dummy@mid_water (wave)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pipefish1",
+      "lookB": "pipefish1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "perform": {
+        "pipefish1": "wave"
+      },
+      "layout": {
+        "pipefish1": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pipefish1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "perform",
+            "id": "pipefish1",
+            "style": "wave"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_UNDERWATER_WIDE"
+    },
+    {
+      "text": "Capillaries inside glow as fresh oxygen rushes through.",
+      "action": "underwater_deep: pipefish_dummy@mid_water (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pipefish1",
+      "lookB": "pipefish1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "pipefish1",
+        "color": "orange"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "pipefish1": {
+          "x": 0,
+          "y": 1.5,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pipefish1"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "pipefish1"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#0c2a44",
+      "floor": "#c2b280",
+      "place": "underwater_deep",
+      "camera": "CAM_CLOSEUP_FACE"
+    },
+    {
+      "text": "Inside a cutaway, oxygen streams like blood through veins.",
+      "action": "human_anatomy_cutaway: sphere_particle@bloodstream (flow_path)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pouch_oxygen",
+      "lookB": "pouch_oxygen",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "cutaway",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "arm",
+      "shotWho": "A",
+      "ramp": true,
+      "motion": {
+        "prop": "pouch_oxygen",
+        "at": {
+          "x": -0.32,
+          "y": 0.45,
+          "z": 0.05
+        },
+        "style": "flow",
+        "from": {
+          "x": -0.32,
+          "y": 1.35,
+          "z": 0.05
+        }
+      },
+      "highlight": null,
+      "sfx": {
+        "text": "liquid whoosh rushing past",
+        "seconds": 1
+      },
+      "layout": {
+        "pouch_oxygen": {
+          "x": -0.32,
+          "y": 1.35,
+          "z": 0.05
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pouch_oxygen"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "motion",
+            "id": "pouch_oxygen",
+            "style": "flow",
+            "to": null,
+            "at": {
+              "x": -0.32,
+              "y": 0.45,
+              "z": 0.05
+            },
+            "part": "chest",
+            "from": {
+              "x": -0.32,
+              "y": 1.35,
+              "z": 0.05
+            }
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_TORSO_FRONT"
+    },
+    {
+      "text": "The pouch’s walls pulse, forcing gas into each egg sac.",
+      "action": "human_anatomy_cutaway: metal_cylinder@stomach (pulse_glow)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pouch_wall",
+      "lookB": "pouch_wall",
+      "holdA": null,
+      "holdB": null,
+      "focus": "A",
+      "shot": "xray",
+      "shotTarget": "A",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": {
+        "prop": "pouch_wall",
+        "color": "red"
+      },
+      "sfx": {
+        "text": "electric hum pulsing",
+        "seconds": 1
+      },
+      "layout": {
+        "pouch_wall": {
+          "x": 0,
+          "y": 1.35,
+          "z": 0.12
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pouch_wall"
+        ],
+        "chars": [
+          "A"
+        ],
+        "actions": [
+          {
+            "kind": "glow",
+            "id": "pouch_wall"
+          },
+          {
+            "kind": "cutaway",
+            "who": "A"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#10151c",
+      "floor": "#1d2430",
+      "place": "human_anatomy_cutaway",
+      "camera": "CAM_MACRO_ORGAN"
+    },
+    {
+      "text": "Like a door latch releasing pressure, oxygen bursts outward.",
+      "action": "locked_doorway: metal_cylinder@latch_gap (shake_violent)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "door_latch",
+      "lookB": "door_latch",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "door_latch",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": {
+        "text": "violent low rumble and rattle",
+        "seconds": 1
+      },
+      "shake": 0.09,
+      "layout": {
+        "door_latch": {
+          "x": 0.5,
+          "y": 1.1,
+          "z": -1.5
+        },
+        "set_locked_doorway": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "door_latch"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "shake"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#7d7a75",
+      "floor": "#5a5855",
+      "place": "locked_doorway",
+      "camera": "CAM_MACRO_LATCH"
+    },
+    {
+      "text": "Tiny fry emerge, already breathing thanks to that pump.",
+      "action": "studio_void: sphere_particle@left_stand (dance)",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "fry_swarm",
+      "lookB": "fry_swarm",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "wide",
+      "shotTarget": "both",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "perform": {
+        "fry_swarm": "dance"
+      },
+      "layout": {
+        "fry_swarm": {
+          "x": -1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "fry_swarm"
+        ],
+        "chars": [],
+        "actions": [
+          {
+            "kind": "perform",
+            "id": "fry_swarm",
+            "style": "dance"
+          }
+        ],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_WIDE_FRONT"
+    },
+    {
+      "text": "Male pipefish delivers oxygen, letting embryos develop without gills.",
+      "action": "studio_void: pipefish_dummy@right_stand",
+      "poseA": "calm",
+      "poseB": "calm",
+      "lookA": "pipefish1",
+      "lookB": "pipefish1",
+      "holdA": null,
+      "holdB": null,
+      "focus": "both",
+      "shot": "hazard_ecu",
+      "shotTarget": "pipefish1",
+      "shotTo": null,
+      "shotPart": "chest",
+      "shotWho": "A",
+      "ramp": false,
+      "motion": null,
+      "highlight": null,
+      "sfx": null,
+      "layout": {
+        "pipefish1": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "charLayout": {
+        "A": {
+          "visible": false
+        },
+        "B": {
+          "visible": false
+        }
+      },
+      "expect": {
+        "objects": [
+          "pipefish1"
+        ],
+        "chars": [],
+        "actions": [],
+        "dropped": []
+      },
+      "wall": "#d9dde0",
+      "floor": "#c4c9cd",
+      "place": "studio_void",
+      "camera": "CAM_CLOSEUP_CENTER"
+    }
+  ]
+}
